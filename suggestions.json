@@ -1,0 +1,343 @@
+{
+  "2187": [
+    {
+      "login": "SlawomirNowaczyk",
+      "score": 0.157,
+      "why": "history on 8/12 files"
+    }
+  ],
+  "2438": [
+    {
+      "login": "superm1",
+      "score": 0.158,
+      "why": "history on 3/6 files \u00b7 Platform Core lead \u00b7 load 3"
+    },
+    {
+      "login": "bitgamma",
+      "score": 0.133,
+      "why": "history on 3/6 files \u00b7 CODEOWNER of 2/6 files \u00b7 load 12"
+    }
+  ],
+  "2892": [
+    {
+      "login": "jeremyfowers",
+      "score": 0.043,
+      "why": "history on 1/2 files \u00b7 Enterprise Grade lead \u00b7 load 50"
+    }
+  ],
+  "3440": [
+    {
+      "login": "superm1",
+      "score": 0.15,
+      "why": "history on 3/5 files \u00b7 Platform Core lead \u00b7 load 4"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.123,
+      "why": "history on 4/5 files \u00b7 load 3"
+    }
+  ],
+  "3441": [
+    {
+      "login": "jeremyfowers",
+      "score": 0.048,
+      "why": "history on 10/10 files \u00b7 load 51"
+    }
+  ],
+  "3566": [],
+  "3575": [
+    {
+      "login": "fl0rianr",
+      "score": 0.12,
+      "why": "history on 3/3 files \u00b7 load 4"
+    }
+  ],
+  "3576": [
+    {
+      "login": "fl0rianr",
+      "score": 0.154,
+      "why": "history on 4/4 files \u00b7 load 5"
+    },
+    {
+      "login": "superm1",
+      "score": 0.152,
+      "why": "history on 3/4 files \u00b7 Platform Core lead \u00b7 load 5"
+    }
+  ],
+  "3624": [
+    {
+      "login": "sreeram-11",
+      "score": 0.207,
+      "why": "history on 6/12 files \u00b7 load 2"
+    },
+    {
+      "login": "superm1",
+      "score": 0.128,
+      "why": "history on 2/12 files \u00b7 Platform Core lead \u00b7 load 6"
+    }
+  ],
+  "3780": [
+    {
+      "login": "superm1",
+      "score": 0.127,
+      "why": "history on 2/3 files \u00b7 Platform Core lead \u00b7 load 7"
+    }
+  ],
+  "3781": [
+    {
+      "login": "superm1",
+      "score": 0.117,
+      "why": "history on 2/5 files \u00b7 Platform Core lead \u00b7 load 8"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.106,
+      "why": "history on 5/5 files \u00b7 load 6"
+    }
+  ],
+  "3782": [
+    {
+      "login": "sreeram-11",
+      "score": 0.446,
+      "why": "history on 4/4 files \u00b7 load 3"
+    }
+  ],
+  "3783": [
+    {
+      "login": "superm1",
+      "score": 0.109,
+      "why": "history on 4/6 files \u00b7 Platform Core lead \u00b7 load 9"
+    }
+  ],
+  "3822": [
+    {
+      "login": "superm1",
+      "score": 0.165,
+      "why": "history on 2/2 files \u00b7 Platform Core lead \u00b7 load 10"
+    }
+  ],
+  "3838": [
+    {
+      "login": "superm1",
+      "score": 0.101,
+      "why": "history on 4/4 files \u00b7 Platform Core lead \u00b7 load 11"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.091,
+      "why": "history on 4/4 files \u00b7 load 7"
+    }
+  ],
+  "3894": [
+    {
+      "login": "abn",
+      "score": 0.192,
+      "why": "history on 2/2 files \u00b7 load 5"
+    },
+    {
+      "login": "jeremyfowers",
+      "score": 0.131,
+      "why": "history on 2/2 files \u00b7 Platform Core lead \u00b7 load 52"
+    }
+  ],
+  "3953": [
+    {
+      "login": "kenvandine",
+      "score": 0.155,
+      "why": "history on 42/49 files \u00b7 Cross-Vendor Support lead \u00b7 load 3"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.09,
+      "why": "history on 49/49 files \u00b7 load 8"
+    }
+  ],
+  "4085": [
+    {
+      "login": "jeremyfowers",
+      "score": 0.075,
+      "why": "history on 2/2 files \u00b7 Enterprise Grade lead \u00b7 load 53"
+    }
+  ],
+  "4100": [
+    {
+      "login": "fl0rianr",
+      "score": 0.104,
+      "why": "history on 3/3 files \u00b7 load 9"
+    }
+  ],
+  "4101": [
+    {
+      "login": "Geramy",
+      "score": 0.1,
+      "why": "history on 8/8 files \u00b7 Remote Use lead \u00b7 load 10"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.099,
+      "why": "history on 8/8 files \u00b7 load 10"
+    }
+  ],
+  "4136": [
+    {
+      "login": "superm1",
+      "score": 0.091,
+      "why": "Platform Core lead \u00b7 load 12"
+    },
+    {
+      "login": "jeremyfowers",
+      "score": 0.07,
+      "why": "history on 3/3 files \u00b7 Platform Core lead \u00b7 load 54"
+    }
+  ],
+  "4173": [
+    {
+      "login": "pwilkin",
+      "score": 0.165,
+      "why": "history on 1/1 files \u00b7 load 2"
+    },
+    {
+      "login": "superm1",
+      "score": 0.133,
+      "why": "history on 1/1 files \u00b7 Platform Core lead \u00b7 load 13"
+    }
+  ],
+  "4192": [
+    {
+      "login": "fl0rianr",
+      "score": 0.096,
+      "why": "history on 5/6 files \u00b7 load 11"
+    },
+    {
+      "login": "superm1",
+      "score": 0.091,
+      "why": "history on 3/6 files \u00b7 Platform Core lead \u00b7 load 14"
+    }
+  ],
+  "4236": [
+    {
+      "login": "kenvandine",
+      "score": 0.146,
+      "why": "history on 1/4 files \u00b7 Cross-Vendor Support lead \u00b7 load 4"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.127,
+      "why": "history on 4/4 files \u00b7 load 12"
+    }
+  ],
+  "4272": [
+    {
+      "login": "kenvandine",
+      "score": 0.135,
+      "why": "history on 8/16 files \u00b7 Cross-Vendor Support lead \u00b7 load 5"
+    },
+    {
+      "login": "fl0rianr",
+      "score": 0.083,
+      "why": "history on 15/16 files \u00b7 load 13"
+    }
+  ],
+  "4300": [
+    {
+      "login": "fl0rianr",
+      "score": 0.159,
+      "why": "history on 2/2 files \u00b7 load 14"
+    }
+  ],
+  "4360": [
+    {
+      "login": "bitgamma",
+      "score": 0.07,
+      "why": "history on 1/1 files \u00b7 load 13"
+    },
+    {
+      "login": "jeremyfowers",
+      "score": 0.038,
+      "why": "history on 1/1 files \u00b7 load 55"
+    }
+  ],
+  "4367": [
+    {
+      "login": "sreeram-11",
+      "score": 0.151,
+      "why": "history on 5/7 files \u00b7 load 4"
+    }
+  ],
+  "4388": [
+    {
+      "login": "sawansri",
+      "score": 0.146,
+      "why": "history on 2/7 files \u00b7 load 3"
+    }
+  ],
+  "4394": [
+    {
+      "login": "bitgamma",
+      "score": 0.072,
+      "why": "history on 1/1 files \u00b7 load 14"
+    },
+    {
+      "login": "jeremyfowers",
+      "score": 0.053,
+      "why": "history on 1/1 files \u00b7 load 56"
+    }
+  ],
+  "4397": [
+    {
+      "login": "bitgamma",
+      "score": 0.062,
+      "why": "history on 1/1 files \u00b7 load 15"
+    }
+  ],
+  "4399": [
+    {
+      "login": "abn",
+      "score": 0.121,
+      "why": "history on 4/4 files \u00b7 load 6"
+    }
+  ],
+  "4402": [],
+  "4439": [
+    {
+      "login": "fl0rianr",
+      "score": 0.246,
+      "why": "history on 9/9 files \u00b7 load 15"
+    }
+  ],
+  "4442": [
+    {
+      "login": "sreeram-11",
+      "score": 0.408,
+      "why": "history on 2/5 files \u00b7 load 5"
+    }
+  ],
+  "4455": [
+    {
+      "login": "sreeram-11",
+      "score": 0.125,
+      "why": "history on 2/2 files \u00b7 load 6"
+    }
+  ],
+  "4480": [
+    {
+      "login": "fl0rianr",
+      "score": 0.131,
+      "why": "history on 2/3 files \u00b7 load 16"
+    }
+  ],
+  "4483": [
+    {
+      "login": "bitgamma",
+      "score": 0.06,
+      "why": "history on 1/1 files \u00b7 load 16"
+    }
+  ],
+  "4484": [
+    {
+      "login": "bitgamma",
+      "score": 0.37,
+      "why": "history on 3/3 files \u00b7 load 17"
+    }
+  ]
+}
